@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | HILVAR Ltd – Enquiries & Callouts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Contact HILVAR Ltd to request a callout, discuss a maintenance contract or ask a question about our building maintenance services.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">HV</div>
+      <div>
+        <div class="logo-text-main">HILVAR LTD</div>
+        <div class="logo-text-sub">Service · Repair · Maintain</div>
+      </div>
+    </a>
+    <nav>
+      <div class="nav-toggle">☰</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="domestic-prices.html">Domestic Prices</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta">
+          <span class="icon">⚡</span>
+          <span>Contact Us</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Get in touch</div>
+        <h1 class="section-title">Contact HILVAR Ltd.</h1>
+      </div>
+      <p class="section-description">
+        For enquiries, quotes or to discuss a callout, you can reach us using the details below.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Contact details</h2>
+      <ul class="list">
+        <li><strong>Email (general enquiries):</strong>
+          <a href="mailto:info@hilvar.co.uk">info@hilvar.co.uk</a>
+        </li>
+        <li><strong>Phone (Nathan):</strong> 07309 115858</li>
+        <li><strong>Phone (Tom):</strong> 07521 822154</li>
+        <li><strong>Service area:</strong> Midlands + 80-mile radius of Birmingham</li>
+      </ul>
+      <p class="form-note">
+        For urgent issues (serious leaks, loss of hot water or power), please call rather than email.
+      </p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> HILVAR Ltd. All rights reserved.</div>
+    <div>Service · Repair · Maintain</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

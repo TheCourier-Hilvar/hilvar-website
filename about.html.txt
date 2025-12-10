@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us | HILVAR Ltd – Service · Repair · Maintain</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Learn about HILVAR Ltd – Midlands-based building maintenance company founded by multi-skilled engineers Nathan Varley and Tom Hill.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">HV</div>
+      <div>
+        <div class="logo-text-main">HILVAR LTD</div>
+        <div class="logo-text-sub">Service · Repair · Maintain</div>
+      </div>
+    </a>
+    <nav>
+      <div class="nav-toggle">☰</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="domestic-prices.html">Domestic Prices</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html" class="nav-cta">
+          <span class="icon">⚡</span>
+          <span>Request a Callout</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Who we are</div>
+        <h1 class="section-title">HILVAR Ltd – a practical, engineering-led maintenance partner.</h1>
+      </div>
+      <p class="section-description">
+        Founded by two multi-skilled engineers, HILVAR Ltd combines hands-on technical experience with strong
+        compliance and documentation to deliver building maintenance you can rely on.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h2>Our mission</h2>
+        <p style="font-size:0.86rem; color:var(--hilvar-muted);">
+          To deliver high-quality, efficient and compliant building maintenance solutions that keep our clients’ sites
+          safe, operational and energy efficient – with a people-first approach in everything we do.
+        </p>
+
+        <h2 style="margin-top:1rem;">Our values</h2>
+        <ul class="list">
+          <li><strong>Honesty</strong> – Integrity and transparency in every interaction.</li>
+          <li><strong>Innovation</strong> – Always looking for smarter, safer, more efficient methods.</li>
+          <li><strong>Loyalty</strong> – We build long-term relationships, not one-off jobs.</li>
+          <li><strong>Value</strong> – Measurable quality and reliability at fair prices.</li>
+          <li><strong>Accountability</strong> – We take ownership of our actions and outcomes.</li>
+          <li><strong>Reliability</strong> – Doing what we say, when we say – every time.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Directors & leadership</h2>
+        <p style="font-size:0.86rem; color:var(--hilvar-muted);">
+          HILVAR Ltd is led by:
+        </p>
+        <ul class="list">
+          <li><strong>Nathan Varley – Compliance Director</strong><br>
+            Responsible for policy development, RAMS, quality management, training and documentation.
+          </li>
+          <li><strong>Tom Hill – Operations Director</strong><br>
+            Oversees client liaison, scheduling, materials and on-site supervision.
+          </li>
+        </ul>
+        <p style="font-size:0.82rem; color:var(--hilvar-muted); margin-top:0.6rem;">
+          Both directors are hands-on engineers, meaning the people managing your account are also close to the work
+          being delivered on site.
+        </p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1.4rem;">
+      <h2>Coverage area</h2>
+      <p style="font-size:0.86rem; color:var(--hilvar-muted);">
+        We operate from the Midlands, typically working within an 80-mile radius of Birmingham. For the right projects
+        and maintenance contracts, we can travel further afield, supported by carefully selected subcontractors where necessary.
+      </p>
+      <div class="strip" style="margin-top:0.8rem;">
+        <div><strong>Need support across multiple sites?</strong> Share your locations and we’ll confirm how we can cover them.</div>
+        <a href="contact.html" class="btn btn-outline">📍 Discuss your portfolio</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> HILVAR Ltd. All rights reserved.</div>
+    <div>Midlands-based multi-trade maintenance.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

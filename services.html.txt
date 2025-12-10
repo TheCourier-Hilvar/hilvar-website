@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services | HILVAR Ltd – Multi-Trade Building Maintenance</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Full list of HILVAR Ltd services – plumbing, electrical, HIU servicing, cylinder maintenance, booster sets, PPM and reactive maintenance.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">HV</div>
+      <div>
+        <div class="logo-text-main">HILVAR LTD</div>
+        <div class="logo-text-sub">Service · Repair · Maintain</div>
+      </div>
+    </a>
+    <nav>
+      <div class="nav-toggle">☰</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="domestic-prices.html">Domestic Prices</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta">
+          <span class="icon">⚡</span>
+          <span>Request a Callout</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Service overview</div>
+        <h1 class="section-title">Multi-trade building maintenance from one trusted partner.</h1>
+      </div>
+      <p class="section-description">
+        HILVAR Ltd provides structured planned maintenance and responsive repair services across plumbing, electrical
+        and general building fabric disciplines for both commercial and domestic clients.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h2>Plumbing & hot water services</h2>
+        <ul class="list">
+          <li>Reactive repairs to leaks, bursts and failed pipework</li>
+          <li>Servicing and replacement of unvented hot-water cylinders</li>
+          <li>Servicing and replacement of immersion heaters and controls</li>
+          <li>Repairs to sanitaryware (WC, basins, baths, showers)</li>
+          <li>Boosted cold-water systems and pressure issues</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Electrical small works</h2>
+        <ul class="list">
+          <li>Fault-finding and repair of small power and lighting</li>
+          <li>Replacement of accessories (sockets, switches, spurs, timers)</li>
+          <li>Connection and isolation of plant and small equipment</li>
+          <li>Planned inspections and basic compliance testing</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="two-col" style="margin-top: 1.4rem;">
+      <div class="card">
+        <h2>HIUs, cylinders & plant</h2>
+        <ul class="list">
+          <li>Routine servicing of Heat Interface Units (HIUs)</li>
+          <li>Balancing, temperature checks and performance optimisation</li>
+          <li>Unvented cylinder safety checks and component replacement</li>
+          <li>Servicing of booster pumps and associated controls</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Fabric & general maintenance</h2>
+        <ul class="list">
+          <li>Making good and minor fabric repairs</li>
+          <li>Sealant replacement, minor carpentry and ironmongery</li>
+          <li>Ceiling tiles, access panels and general upkeep items</li>
+          <li>Small project works and one-off jobs</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 1.4rem;">
+      <h2>Planned Preventive Maintenance (PPM)</h2>
+      <p style="font-size: 0.86rem; color: var(--hilvar-muted);">
+        For commercial portfolios we design simple, clear PPM schedules that match your risk profile and budget.
+        Every visit is documented with digital job sheets and photos so you always know what’s been completed and what
+        requires follow-up.
+      </p>
+      <ul class="list">
+        <li>Asset register and basic condition notes</li>
+        <li>Planned servicing dates agreed around your operations</li>
+        <li>RAMS and permits as required for each visit</li>
+        <li>Transparent labour and materials breakdown</li>
+      </ul>
+      <div class="strip" style="margin-top: 1rem;">
+        <div><strong>Need a PPM proposal?</strong> Send us your sites and current issues and we’ll prepare a simple
+          schedule and quote.
+        </div>
+        <a href="contact.html" class="btn btn-outline">📩 Discuss PPM options</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> HILVAR Ltd. All rights reserved.</div>
+    <div>Service · Repair · Maintain</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Domestic Price List | HILVAR Ltd – Transparent Pricing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Transparent domestic callout and labour rates from HILVAR Ltd for plumbing, electrical and general maintenance.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">HV</div>
+      <div>
+        <div class="logo-text-main">HILVAR LTD</div>
+        <div class="logo-text-sub">Service · Repair · Maintain</div>
+      </div>
+    </a>
+    <nav>
+      <div class="nav-toggle">☰</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="domestic-prices.html" class="active">Domestic Prices</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta">
+          <span class="icon">⚡</span>
+          <span>Request a Callout</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Domestic price list</div>
+        <h1 class="section-title">Clear, upfront pricing for domestic customers.</h1>
+      </div>
+      <p class="section-description">
+        No hidden extras – our domestic labour rates are published so you know what to expect before we arrive.
+        Materials and specialist parts are charged separately and agreed with you first.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Standard domestic labour rates (Mon–Fri, 08:00–17:00)</h2>
+      <table class="pricing-table">
+        <thead>
+        <tr>
+          <th>Service</th>
+          <th>Rate (ex. VAT)</th>
+          <th>Notes</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Call-out (first hour on site)</td>
+          <td class="price-highlight">£90.00</td>
+          <td>Includes travel and up to 60 minutes on site</td>
+        </tr>
+        <tr>
+          <td>Additional time</td>
+          <td class="price-highlight">£15.00 per 15 mins</td>
+          <td>Charged in 15-minute increments after the first hour</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <p style="font-size:0.82rem; color:var(--hilvar-muted); margin-top:0.8rem;">
+        <strong>Materials & parts:</strong> Charged separately and always discussed with you before fitting.<br>
+        <strong>Quotes:</strong> For larger works (e.g. cylinder replacement), a fixed-price quotation will be provided.
+      </p>
+    </div>
+
+    <div class="two-col" style="margin-top:1.4rem;">
+      <div class="card">
+        <h2>Out-of-hours domestic rates</h2>
+        <table class="pricing-table">
+          <thead>
+          <tr>
+            <th>Time band</th>
+            <th>First hour (ex. VAT)</th>
+            <th>Additional time</th>
+          </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td>Weekday evenings / early mornings</td>
+            <td class="price-highlight">£144.00</td>
+            <td>£24.00 per 15 mins</td>
+          </tr>
+          <tr>
+            <td>Weekends (Saturday & Sunday)</td>
+            <td class="price-highlight">£180.00</td>
+            <td>£30.00 per 15 mins</td>
+          </tr>
+          <tr>
+            <td>Bank holidays</td>
+            <td class="price-highlight">£200.00</td>
+            <td>£35.00 per 15 mins</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h2>What’s included in the call-out?</h2>
+        <ul class="list">
+          <li>Travel to your property within our coverage area</li>
+          <li>Initial investigation and fault-finding</li>
+          <li>Temporary make-safe if a full repair isn’t possible immediately</li>
+          <li>Advice and, where required, a fixed-price quote for follow-on works</li>
+        </ul>
+        <p class="form-note">
+          <strong>Note:</strong> Parking charges, congestion charges or tolls may be added where unavoidable and will be shown on your invoice.
+        </p>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div>
+        Ready to book a visit? Send us a quick enquiry and we’ll confirm availability and costs before attending.
+      </div>
+      <a href="contact.html" class="btn btn-primary">📩 Request a domestic visit</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> HILVAR Ltd. All rights reserved.</div>
+    <div>Transparent domestic pricing as standard.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
